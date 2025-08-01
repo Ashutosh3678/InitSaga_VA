@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add initial loading styles */
+html, body {
+  background-color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  background-color: #000000;
+  min-height: 100vh;
+}
+
+/* Prevent FOUC (Flash of Unstyled Content) */
+.no-fouc {
+  visibility: visible;
+  opacity: 1;
+}
+
+@font-face {
+  font-family: 'GameOfSquids';
+  src: url('/assets/fonts/GameOfSquids.ttf') format('truetype');
+}
+
+.animated-element {
+  will-change: transform, opacity;
+}
+
+@media (max-width: 768px) {
+  *:hover {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+.disable-animations * {
+  animation: none !important;
+  transition: none !important;
+}
+* {
+  will-change: auto;
+  backface-visibility: hidden;
+}
+
+
+
+:root {
+  --background-color: #010038;
+  --color-1: #293A80;
+  --color-2: #537EC5;
+  --color-3: #F39422;
+  scroll-behavior: smooth;
+}
+
+body {
+  /* font-family: 'Orbitron', sans-serif;  */
+  background-color: var(--background-color);
+  color: white;
+  margin: 0;
+  padding: 0;
+  letter-spacing: 0.07em; 
+  word-spacing: 0.3em;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+h1, h2, h3 {
+  /* font-family: 'GameOfSquids', sans-serif;  */
+  text-transform: uppercase; 
+}
+
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Optional background styling 
+#main-container {
+  background-image: url('/assets/background1.webp');
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+
+#backGround {
+  background-image: url('/assets/background3.webp');
+  background-size: cover;
+  opacity: 0.2;
+  background-position: center;
+}
+*/
+
+/* * {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+} */
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  /* will-change: transform; */
+}
+
+.floating-shapes {
+  pointer-events: none;
+}
+
+

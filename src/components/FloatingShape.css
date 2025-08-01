@@ -1,0 +1,86 @@
+        .floating-shapes {
+            position: fixed;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .shape {
+            position: absolute;
+            box-shadow: 0 0 100px rgba(255, 0, 130, 0.5); /* Increased shadow brightness */
+            backdrop-filter: blur(6px); /* Reduced blur for a sharper look */
+        }
+
+        .shape:nth-child(1) {
+            width: 0;
+            height: 0;
+            border-left: 200px solid transparent;
+            border-right: 200px solid transparent;
+            border-bottom: 346px solid rgba(255, 0, 130, 0.25); /* Increased opacity */
+            background: none;
+            top: -150px;
+            left: -120px;
+            animation: float 15s infinite;
+            filter: drop-shadow(0 0 30px rgba(255, 0, 130, 0.7)); /* Increased shadow brightness */
+        }
+
+        .shape:nth-child(2) {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            bottom: -80px;
+            left: -60px;
+            animation: float 18s infinite reverse;
+            background: radial-gradient(
+                circle at center,
+                rgba(255, 0, 130, 0.6), /* Increased opacity */
+                rgba(255, 0, 130, 0.2) 50%, /* Increased opacity */
+                transparent 70%
+            );
+        }
+
+        .shape:nth-child(3) {
+            width: 250px;
+            height: 250px;
+            border-radius: 0;
+            top: 40%;
+            right: 25%;
+            animation: float 20s infinite;
+            background: linear-gradient(
+                45deg,
+                rgba(255, 0, 130, 0.5), /* Increased opacity */
+                rgba(255, 0, 130, 0.1) /* Increased opacity */
+            );
+        }
+
+        .shape:nth-child(4) {
+            width: 200px;
+            height: 200px;
+            border-radius: 15%;
+            top: 15%;
+            left: 25%;
+            animation: float 22s infinite reverse;
+            background: radial-gradient(
+                circle at center,
+                rgba(255, 0, 130, 0.4), /* Increased opacity */
+                rgba(255, 0, 130, 0.1) 50%, /* Increased opacity */
+                transparent 70%
+            );
+        }
+
+        .shape:nth-child(5) {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            top: 5%;
+            right: 35%;
+            animation: float 25s infinite;
+            background: radial-gradient(
+                circle at center,
+                rgba(255, 0, 130, 0.3), /* Increased opacity */
+                rgba(255, 0, 130, 0.1) 50%, /* Increased opacity */
+                transparent 70%
+            );
+        }
+        
